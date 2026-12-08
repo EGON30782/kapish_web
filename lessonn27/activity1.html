@@ -1,0 +1,61 @@
+<html>
+<head>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: chocolate;
+            text-align: center;
+            padding: 30px;
+        }
+        h1 {
+            color: navy;
+        }
+        input {
+            padding: 8px;
+            margin: 5px;
+            border: 2px solid navy;
+            border-radius: 6px;
+            width: 220px;
+        }
+        button {
+            background: navy;
+            color: white;
+            padding: 10px 25px;
+            border: none;
+            border-radius: 20px;
+            cursor: pointer;
+        }
+        #timer {
+            color: grey;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>lucky draw</h1>
+    <p>enter your name and guess a number to win!</p>
+
+    <input type="text" id="name"  placeholder="your name" required><br>
+    <p id="msg-name"></p> 
+
+    <input type="number" id="guess" placeholder="guess to number (1 to 5)" min="1" max="5
+    " required><br>
+    <p id="msg-guess"></p>
+
+     <button onclick"checkform()">try my luck!</button>
+     <p id="result"></p>
+     <p id="timer"></p>
+
+     <script>
+         var second = 0;
+         setInterval(function () {
+            seconds = seconds + 1;
+            document.getElementById("timer").textcontent = "you have been here for " + second +" second!";
+         }, 1000)
+
+         function checkform() {
+            var name = doc
+         }
+     </script>
+</body>
+</html>
