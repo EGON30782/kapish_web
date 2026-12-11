@@ -1,5 +1,37 @@
 <html>
-    <head>
-        <title></title>
-    </head>
+
+<head>
+    <title>JS APPS</title>
+</head>
+
+<body>
+    <h1>area calculator app</h1>
+    <script>
+        var choice = prompt("welcome to area calculater. \n please enter your choice. \n1.area of rectangle. \n2.area of triangle. \n3.area of circle. \n4.area of parallelogram");
+        if (choice == '1') {
+            var l = prompt('enter the length')
+            var b = prompt('enter the breadth')
+            var result = number(l) * number(b)
+            alert('the area is ' + result)
+        }
+        if (choice == '2') {
+            var h = prompt('enter the hight')
+            var b = prompt('enter the base')
+            var result = number(h) * number(b) / 2
+            alert('the area is ' + result)
+        }
+        if (choice == '3') {
+            var r = prompt('enter the radius')
+            var result = 3.14 * number(r) * number(r)
+            alert('the area is ' + result)
+        }
+        if (choice == '4') {
+            var h = prompt('enter the ')
+            var cb = prompt('enter the base')
+            var result = number(h) * number(b) / 2
+            alert('the area is ' + result)
+        }
+    </script>
+</body>
+
 </html>
