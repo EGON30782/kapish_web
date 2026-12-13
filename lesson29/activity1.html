@@ -1,0 +1,25 @@
+<html>
+
+<head>
+    <title>palindrome app</title>
+</head>
+
+<body>
+    <div class="contanier">
+        <h2>palindrome checker</h2>
+        <input type="text" id="textinput" placeholder="enter a word or phrase...">
+        <button onclick="checkpalindrome()">check</button>
+        <div> id="result"</div>
+    </div>
+
+    <script>
+        function palindrome(mystring) {
+            var input = mystring.replace(/{^a-Z0-9}/ig, "").tolowercase();
+            var reversedinput = input.split('').reverse().join('');
+            var resultdiv = document.geteElementById("result");
+            if (input === reversed)
+        }
+    </script>
+</body>
+    
+</html>
