@@ -17,7 +17,22 @@
             var input = mystring.replace(/{^a-Z0-9}/ig, "").tolowercase();
             var reversedinput = input.split('').reverse().join('');
             var resultdiv = document.geteElementById("result");
-            if (input === reversed)
+                        if (input === reversedInput) {
+                                    resultDiv.innerHTML = "<strong>" + myString + "</strong> is a palindrome!";
+                                    resultDiv.style.color = "green";
+                                } else {
+                                    resultDiv.innerHTML = "<strong>" + myString + "</strong> is not a palindrome.";
+                                    resultDiv.style.color = "red";
+                                }
+                            }
+                            function checkPalindrome() {
+                                var userText = document.getElementById("textInput").value;
+                                palindrome(userText);
+                            }
+                        </script>
+    </body>
+    
+    </html>
         }
     </script>
 </body>
