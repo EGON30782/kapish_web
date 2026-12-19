@@ -21,8 +21,23 @@
         const myitem = document.getElementById("myitem")
 
         myform.addEventListener("submit", (e) => {
-            e.preventdefault
-        })
+            e.preventdefault();
+            const text = myinput.value.trim();
+            if (!text) return;
+            
+            const li = document.createElement("li")
+            const span = document.createElement("span")
+            span.textcontext = text; 
+
+             const del = document.createElement("button")               del.textcontext = delete;
+              del.onclick = () => li.remove(); 
+  
+             li.append(span, del)
+             myitem.append(li)
+
+             myinput.value = "";
+             myinput.focus();
+          });
         
     </script>
 
