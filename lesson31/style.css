@@ -1,0 +1,33 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background: -moz-radial-gradient(circle at center, black 0% darkblue 100%);
+    font-family: ui-monospace, sfmono-reguler, menlo, monaco, consolas, "liberation mono", "courier new", monospace;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.clock-container {
+    background: black (15, 23, 42, 0.65);
+    padding: 45px 70px;
+    border-radius: 20px;
+    border: 2px solid #ffffff;
+    box-shadow: 
+      0 0 15px #00f3ff    
+      0 0 40px #00f3ff
+    inset 0 0 20px #69afed;
+}
+
+#myclockdisplay {
+    font-size: 4.5rem;
+    font-weight: 800;
+    letter-spacing: 5px;
+    color: #e0ffff;
+}

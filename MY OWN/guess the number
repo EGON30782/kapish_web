@@ -39,7 +39,7 @@
 
 <body>
 
-    <h1>Lucky Draw</h1>
+    <h1>WIN THE LOTTRY</h1>
     <p>Enter your name and guess a number to win!</p>
 
     <input type="text" id="name" placeholder="Your name" required><br>
@@ -75,7 +75,7 @@
             }
 
             if (guess == "") {
-                document.getElementById("msg-guess").textContent = "Please enter a guess!";
+                document.getElementById("msg-guess").textContent = "Please!";
                 document.getElementById("msg-guess").style.color = "red";
                 ok = false;
             } else {
