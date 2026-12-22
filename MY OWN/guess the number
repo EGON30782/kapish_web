@@ -45,7 +45,7 @@
     <input type="text" id="name" placeholder="Your name" required><br>
     <p id="msg-name"></p>
 
-    <input type="number" id="guess" placeholder="Guess a number (1 to 5)" min="1" max="5" required><br>
+    <input type="number" id="guess" placeholder="place 5 numbers from (1 to 20)" min="1" max="20" required><br>
     <p id="msg-guess"></p>
 
     <button onclick="checkForm()">Try My Luck!</button>
@@ -75,21 +75,21 @@
             }
 
             if (guess == "") {
-                document.getElementById("msg-guess").textContent = "Please!";
+                document.getElementById("msg-guess").textContent = "Please put five numbers!";
                 document.getElementById("msg-guess").style.color = "red";
                 ok = false;
             } else {
-                document.getElementById("msg-guess").textContent = "Guess saved!";
+                document.getElementById("msg-guess").textContent = "number saved!";
                 document.getElementById("msg-guess").style.color = "green";
             }
 
             if (ok == true) {
                 var lucky = Math.floor(Math.random() * 5) + 1;
                 if (guess == lucky) {
-                    document.getElementById("result").textContent = "You win, " + name + "! The lucky number was " + lucky + "!";
+                    document.getElementById("result").textContent = "You win, " + name + "! The 5 numbers were " + lucky + "!";
                     document.getElementById("result").style.color = "green";
                 } else {
-                    document.getElementById("result").textContent = "So close, " + name + "! The lucky number was " + lucky + ". Try again!";
+                    document.getElementById("result").textContent = "So close, " + name + "! The 5 number was " + lucky + ". Try again!";
                     document.getElementById("result").style.color = "navy";
                 }
             }

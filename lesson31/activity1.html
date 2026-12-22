@@ -2,42 +2,43 @@
 <html lang="en">
 
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" context="width=device-width, initial-scale=1.0">
-    <title>digital clock</title>
-    <link rel="stylesheet" href="style.css"
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Clock</title>
+    <link rel="stylesheet" href="style.css">
 
 </head>
 
 <body>
-    
+
     <div class="clock-container">
-        <div id="myclockdisplay"></div>
+        <div id="MyClockDisplay"></div>
     </div>
 
     <script>
-        function showtime() {
-            const date = new date();
-            let h = date.gethours();
-            let m = date.getminutes();
-            let s = date.getseconds();
-            let session ="AM";
+        function showTime() {
+            const date = new Date();
+            let h = date.getHours();
+            let m = date.getMinutes();
+            let s = date.getSeconds();
+            let session = "AM";
             if (h >= 12) {
-                session = "pm";
+                session = "PM";
             }
             if (h === 0) {
                 h = 12;
             } else if (h > 12) {
                 h = h - 12;
             }
-            h = (h > 10) ? "0" + h : h;  
-            m = (m > 10) ? "0" + m : m;
-            s = (s > 10) ? "0" + s : s; 
-            const time =' ${h}:${m}:${s} ${session};' 
-            document.getElementById(myclockdisplay).textContent = time;
-            settimeout(showtime,1000); 
-          }
-          showtime();
+            h = (h < 10) ? "0" + h : h;
+            m = (m < 10) ? "0" + m : m;
+            s = (s < 10) ? "0" + s : s;
+            const time = `${h}:${m}:${s} ${session}`;
+            document.getElementById("MyClockDisplay").textContent = time;
+            setTimeout(showTime, 1000);
+        }
+        showTime();
     </script>
 </body>
+
 </html>

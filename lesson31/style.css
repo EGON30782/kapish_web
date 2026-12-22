@@ -30,4 +30,10 @@ body{
     font-weight: 800;
     letter-spacing: 5px;
     color: #e0ffff;
+    font-variant-numeric: tabular-nums;
+    text-shadow: 
+    0 0 5px #ffffff,
+    0 0 15px #00f3ff,
+    0 0 30px #00f3ff,
+    0 0 15px #0088ff;
 }
