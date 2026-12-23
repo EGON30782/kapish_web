@@ -1,4 +1,4 @@
-,<html>
+<html>
     <head>
         <meta charset="utf-8">
         <title>stopwatch</title>
@@ -7,9 +7,9 @@
     <body>
         <div id="time">00.00</div>
         <div class="button">
-            <button> id="start">start</button>
-            <button> id="stop">stop</button>
-            <button> id="reset">reset</button>
+            <button id="start">start</button>
+            <button id="stop">stop</button>
+            <button id="reset">reset</button>
         </div>
         <script>
             let ms = 0, timer;
@@ -17,9 +17,16 @@
             document.getElementById("start").onclick = () => {
                 clearInterval(timer)
                 timer = setInterval(() => {
-                    ms
-                })
-            }
+                    ms++;
+                    time.textContent = (ms / 100).toFixed(2).padStart(5, "0");
+                }, 10);
+            };
+              document.getElementById("stop").onclick = () => clearInterval(timer);
+              document.getElementById("reset").onclick = () => {
+                clearInterval(timer);
+                ms = 0;
+                time.textContent = "00.00";
+              }
         </script>
     </body>
 </html>
