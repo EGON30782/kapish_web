@@ -26,3 +26,26 @@ body {
     display: flex;
     gap: 12px;
 }
+
+button {
+    padding: 10px 22px;
+    font: inherit;
+    font-size: 0.9rem;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--neon);
+    background: rgba(0, 247, 255, 0.05);
+    border: 1px solid rgba(0, 247, 255, 0.45);
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, box-shadow 0.2s ease, transform 0.1s ease;
+}
+
+button:hover {
+    background: rgba(0, 247, 255, 0.16);
+    box-shadow: 0 0 14px rgba(0, 247, 255, 0.25);
+}
+
+button:active {
+    transform: scale(0.97);
+}
